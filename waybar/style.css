@@ -1,0 +1,89 @@
+* {
+    font-family: FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    
+}
+
+
+
+window#waybar {
+    background-color: rgba(70, 0, 102, 0);
+    border-bottom: 3px solid rgba(100, 114, 125, 0);
+    color: #daaffd;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+window#waybar.termite {
+    background-color: #3F3F3F;
+}
+
+window#waybar.chromium {
+    background-color: #000000;
+    border: none;
+}
+
+button,
+#clock,
+#battery,
+#cpu,
+#memory,
+#disk,
+#custom-waybar-media,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media,
+#tray,
+#mode,
+#idle_inhibitor,
+#scratchpad,
+#power-profiles-daemon,
+#mpd,
+#custom-power,
+#window {
+
+    box-shadow: inset 0 -3px transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0 12px;
+    background-color:#2e004d;
+    color: #d9bdf3;
+    margin: 0 0px;
+}
+
+button:hover,
+#clock:hover,
+#battery:hover,
+#cpu:hover,
+#memory:hover,
+#disk:hover,
+#custom-waybar-media:hover,
+#temperature:hover,
+#backlight:hover,
+#network:hover,
+#pulseaudio:hover,
+#wireplumber:hover,
+#custom-media:hover,
+#tray:hover,
+#mode:hover,
+#idle_inhibitor:hover,
+#scratchpad:hover,
+#power-profiles-daemon:hover,
+#mpd:hover,
+#custom-power:hover,
+#window:hover {
+    background: inherit;
+    box-shadow: inset 0 -3px #7100bc;
+    background: rgba(46, 0, 77, 0.314);
+}
+
+#custom-power{
+    font-size: 22px;
+}

@@ -1,0 +1,100 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "source": "~/.config/fastfetch/ascii2.txt",
+        "color": {
+        "1": "38;2;255;34;34",
+        "2": "38;2;255;172;32",
+        "3": "38;2;255;255;32",
+        "4": "38;2;32;159;69",
+        "5": "38;2;32;109;255",
+        "6": "38;2;148;38;167",
+        "7": "cyan"
+        }
+    },
+    "display": {
+        "separator": "",
+        "color": "34",
+        "key": {
+            "width": 17
+        }
+    },
+    "modules": [
+
+        {
+            "key": " ",
+            "type": "custom"
+        },
+        {
+            "key": "╭─────────────╮",
+            "type": "custom"
+        },
+        {
+            // draw borders first to make colors of left and right border consistant
+            "key": "│             │\u001b[13D\u001b[38;2;255;34;34m user",
+            "type": "title",
+            "format": "{1}"
+        },
+        {
+            "key": "│             │\u001b[13D\u001b[38;2;255;34;34m󰇅 hostname",
+            "type": "title",
+            "format": "{2}"
+        },
+        {
+            "key": "│             │\u001b[13D\u001b[38;2;255;172;32m󰅐 uptime",
+            "type": "uptime"
+        },
+        {
+            "key": "│             │\u001b[13D\u001b[38;2;255;172;32m󰟾 distro",
+            "type": "os"
+        },
+        {
+            "key": "│             │\u001b[13D\u001b[38;2;255;255;32m kernel",
+            "type": "kernel"
+        },
+        {
+            "key": "│             │\u001b[13D\u001b[38;2;255;255;32m󰇄 desktop",
+            "type": "de"
+        },
+        {
+            "key": "│             │\u001b[13D\u001b[38;2;32;159;69m terminal",
+            "type": "terminal"
+        },
+        {
+            "key": "│             │\u001b[13D\u001b[38;2;32;159;69m shell",
+            "type": "shell"
+        },
+        {
+            "key": "│             │\u001b[13D\u001b[38;2;32;109;255m󰍛 cpu",
+            "type": "cpu"
+        },
+        {
+            "key": "│             │\u001b[13D\u001b[38;2;32;109;255m memory",
+            "type": "memory"
+        },
+        {
+            "key": "│             │\u001b[13D\u001b[38;2;148;38;167m󰉉 disk",
+            "type": "disk",
+            "folders": "/"
+        },
+        {
+            "key": "│             │\u001b[13D\u001b[38;2;148;38;167m󰩟 network",
+            "type": "localip",
+            "format": "{1} ({4})"
+        },
+        {
+            "key": "├─────────────┤",
+            "type": "custom"
+        },
+        {
+            "key": "│             │\u001b[13D\u001b[m colors",
+            "type": "colors",
+            "symbol": "circle"
+        },
+        {
+            "key": "╰─────────────╯",
+            "type": "custom"
+        }
+        
+    ]
+}

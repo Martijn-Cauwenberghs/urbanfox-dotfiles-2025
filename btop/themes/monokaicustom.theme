@@ -1,0 +1,92 @@
+#Bashtop monokai theme
+#by aristocratos
+
+# Colors should be in 6 or 2 character hexadecimal or single spaced rgb decimal: "#RRGGBB", "#BW" or "0-255 0-255 0-255"
+# example for white: "#FFFFFF", "#ff" or "255 255 255".
+
+# All graphs and meters can be gradients
+# For single color graphs leave "mid" and "end" variable empty.
+# Use "start" and "end" variables for two color gradient
+# Use "start", "mid" and "end" for three color gradient
+
+# Main background, empty for terminal default, need to be empty if you want transparent background
+theme[main_bg]=""
+
+# Main text color
+theme[main_fg]="#CCCCCC"
+
+# Title color for boxes
+theme[title]="#CCCCCC"
+
+# Higlight color for keyboard shortcuts
+theme[hi_fg]="#BB6622"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#BB6622"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#CCCCCC"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#424242"
+
+# Color of text appearing on top of graphs, i.e uptime and current network graph scaling
+theme[graph_text]="#888888"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#ff0000"
+
+# Cpu box outline color
+theme[cpu_box]="#888888"
+
+# Memory/disks box outline color
+theme[mem_box]="#888888"
+
+# Net up/down box outline color
+theme[net_box]="#888888"
+
+# Processes box outline color
+theme[proc_box]="#888888"
+
+# Box divider line and small boxes line color
+theme[div_line]="#888888"
+
+# Temperature graph colors
+theme[temp_start]="#0000ff"
+theme[temp_mid]="#ff00ff"
+theme[temp_end]="#ff0000"
+
+# CPU graph colors
+theme[cpu_start]="#77ff00"
+theme[cpu_mid]="#ffcc00" #ffcc00"
+theme[cpu_end]="#ff0000"
+
+# Mem/Disk free meter
+theme[free_start]="#77ff00"
+theme[free_mid]="#ffcc00"
+theme[free_end]="#ff0000"
+
+# Mem/Disk cached meter
+theme[cached_start]="#77ff00"
+theme[cached_mid]="#ffcc00"
+theme[cached_end]="#ff0000"
+
+# Mem/Disk available meter
+theme[available_start]="#77ff00"
+theme[available_mid]="#ffcc00"
+theme[available_end]="#ff0000"
+
+# Mem/Disk used meter
+theme[used_start]="#77ff00"
+theme[used_mid]="#ffcc00"
+theme[used_end]="#ff0000"
+
+# Download graph colors
+theme[download_start]="#77ff00"
+theme[download_mid]="#ffcc00"
+theme[download_end]="#ff0000"
+
+# Upload graph colors
+theme[upload_start]="#77ff00"
+theme[upload_mid]="#ffcc00"
+theme[upload_end]="#ff0000"
